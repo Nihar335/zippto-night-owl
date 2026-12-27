@@ -106,6 +106,10 @@ with tabs[0]:
                    "Margin includes night store cost.")
 
         pd_split = run(M.query(KPIS, "period", filters))
+        if group != "All" and "Night" in pd_split.period.tolist():
+            st.info("**Reading night margin for one group:** both groups' orders share each store's nightly ₹2,300, so this is "
+                    "not what nights would earn if everyone were in this group. For that, see \"If everyone paid ₹25 fee\" "
+                    "in the Night P&L tab.")
         view = pd_split.rename(columns={"period": "Period", **{m: M.METRICS[m][0] for m in KPIS}})
         for m in KPIS:
             view[M.METRICS[m][0]] = [M.fmt(m, v) for v in pd_split[m]]

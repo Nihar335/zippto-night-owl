@@ -72,5 +72,8 @@ def test_app_runs_and_filters_work():
     at.multiselect[1].set_value(["00-04 Night"]).run()
     assert not at.exception
     assert at.metric[0].value == "5,061" and at.metric[3].value == "-₹52.14"
+    assert not at.info or "Reading night margin" not in at.info[0].value
+    at.segmented_control[0].set_value("Control (₹25 fee)").run()
+    assert not at.exception and "Reading night margin" in at.info[0].value
     at.slider[0].set_value((1, 8)).run()          # no nights before launch
     assert not at.exception and at.warning
