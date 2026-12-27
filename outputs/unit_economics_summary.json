@@ -1,0 +1,20 @@
+{
+  "night_total_margin": -631513.42,
+  "night_weekly_margin": -78939.1775,
+  "orders_per_store_night": 32.74888392857143,
+  "break_even_orders_per_store_night": 47.21859208948845,
+  "fee_all_total_margin": -368028.93000000005,
+  "fee_all_ci": [
+    -422390.5529743045,
+    -312582.3330789936
+  ],
+  "store_nights_without_orders": 0,
+  "night_on_time_within_10_min_pct": 28.35088436765157,
+  "day_on_time_within_10_min_pct": 66.58401612378188,
+  "night_promised_minutes": 15.0,
+  "day_promised_minutes": 10.0,
+  "night_margin_brief_definition": -21.521774188051666,
+  "night_margin_if_goods_margin_lost_on_refunds": -24.3633251951062,
+  "night_margin_if_refund_is_full_loss": -34.43791396926017,
+  "night_margin_if_discount_fully_borne": -29.976996312578827
+}

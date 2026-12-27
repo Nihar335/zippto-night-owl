@@ -1,0 +1,10 @@
+streamlit>=1.50
+duckdb>=1.2
+pandas>=2.1
+altair>=5.5
+pyarrow>=16
+numpy>=1.26
+# analysis, report and tests only
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8

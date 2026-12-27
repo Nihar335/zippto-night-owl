@@ -1,0 +1,16 @@
+{
+  "model": "mean of last 14 nights",
+  "backtest_mae": {
+    "mean of all nights": 22.70680272108844,
+    "mean of last 28 nights": 17.76700680272108,
+    "mean of last 14 nights": 13.731292517006798,
+    "same weekday last week": 21.047619047619047,
+    "linear trend": 27.3575836875326
+  },
+  "wape_pct": 2.692410297452313,
+  "nightly_forecast": 507.5,
+  "band": 38.822010938813214,
+  "four_week_total": 14210.0,
+  "per_store_night": 31.71875,
+  "last_4_weeks_total": 14280.0
+}

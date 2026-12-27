@@ -1,0 +1,8 @@
+# raw competition data: download it from the brief (see README)
+DATASET/
+__pycache__/
+.pytest_cache/
+.venv/
+.streamlit/secrets.toml
+report/*.html
+WALKTHROUGH_PREP.md
