@@ -4,6 +4,7 @@ India AI Open, Round 2, Data Analyst (Gen AI), Build.
 
 **Answer: losing.** A night order loses ₹21.52 and a day order earns ₹97.17. Free delivery raised night orders 14.85% over eight weeks, but the lift fell from 37% in week one to 0% in week eight, while delivery was still free. Recommendation: charge the ₹25 fee, keep Bengaluru, give Mumbai four more weeks, pause Gurugram and Hyderabad.
 
+- **Live dashboard:** https://zippto-night-owl-nihar335.streamlit.app
 - **Report and CFO memo:** [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf)
 - **Answers to the 12 questions, with queries:** [ANSWERS.md](ANSWERS.md)
 
